@@ -1,3 +1,4 @@
 # Project Made in godot 
 ## Video
-[./demo.gif]
+![Demo](assets/demo.gif)
+
